@@ -21,7 +21,7 @@ Supports four operating modes (SCAN / MANUAL / TRACK / IDLE) and communicates wi
 | 항목 | 내용 |
 |------|------|
 | 컨트롤러 | ROBOTIS OpenRB-150 |
-| 서보 | Dynamixel (Protocol 2.0) |
+| 서보 | Dynamixel XL430-W250-T (Protocol 2.0) |
 | Pan 서보 ID | 1 |
 | Tilt 서보 ID | 2 |
 | 통신 속도 | 1,000,000 bps (Dynamixel) |
@@ -121,8 +121,8 @@ home               센터(2047)로 복귀
 
 | 레포 | 설명 |
 |------|------|
-| [sentinel-eoir](https://github.com/ojh999) | Jetson 측 제어 코드 |
-| [meta-zybo-bridge](https://github.com/ojh999) | 자이보 제어 코드 |
+| [jetson-controller](https://github.com/ojh999) | Jetson 측 제어 코드 |
+| [xybo-controller](https://github.com/ojh999) | 자이보 제어 코드 |
 | openrb-controller | OpenRB-150 펌웨어 (현재) |
 
 ---
