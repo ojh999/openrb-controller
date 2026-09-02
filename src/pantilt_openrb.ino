@@ -106,7 +106,7 @@ int      rx_idx = 0;
 // ════════════════════════════════════════════════════════════
 //  유틸
 // ════════════════════════════════════════════════════════════
-uint8_t calcChecksum(uint8_t *data, uint8_t len)
+uint8_t calcChecksum(const uint8_t *data, uint8_t len)
 {
     uint8_t sum = 0;
     for (uint8_t i = 0; i < len; i++) sum += data[i];
